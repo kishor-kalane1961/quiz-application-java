@@ -344,7 +344,7 @@ Possible future enhancements include:
 
 ## 👨‍💻 Author
 
-**Krish**
+**Kishor Kalane**
 
 Computer Engineering Student
 
